@@ -1,0 +1,30 @@
+h1{
+    text-align: center;
+    color: rgb(81, 215, 141);
+}
+body{
+    background-image: url("bg.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: rgb(220, 204, 204);
+}
+.survay{
+    background:rgba(43, 26, 91, 0.92);
+    width:600px;
+    height:550px;
+    margin:45px auto;
+    border-radius: 10px;
+    padding: 28px 32px 22px 32px;
+}
+button{
+    background-color: rgba(33, 1, 9, 0.897);
+    padding:3px 9px 3px 9px;
+    color:rgb(24, 149, 28);
+}
+td{
+    padding: 8px 5px;
+}
+button:hover{
+    background-color: rgb(78, 38, 3);
+    color: wheat;
+}
